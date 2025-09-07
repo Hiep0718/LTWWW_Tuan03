@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #87CEEB;
+            padding: 20px;
+            margin: 0;
+        }
+
+        .form-container {
+            background-color: #87CEEB;
+            padding: 30px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .form-row {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        label {
+            color: white;
+            font-weight: bold;
+            width: 140px;
+            display: inline-block;
+            text-align: left;
+        }
+
+        input[type="text"], input[type="email"], select, textarea {
+            padding: 5px;
+            border: 1px solid #ccc;
+            background-color: white;
+            margin-left: 10px;
+        }
+
+        input[type="text"], input[type="email"] {
+            width: 200px;
+        }
+
+        select {
+            width: 80px;
+            margin-right: 5px;
+        }
+
+        textarea {
+            width: 300px;
+            height: 80px;
+            resize: vertical;
+        }
+
+        .gender-group {
+            margin-left: 10px;
+        }
+
+        .gender-group input[type="radio"] {
+            margin-right: 5px;
+            margin-left: 15px;
+        }
+
+        .gender-group label {
+            width: auto;
+            color: white;
+            margin-right: 10px;
+        }
+
+        .hobbies-section {
+            margin: 20px 0;
+        }
+
+        .hobbies-row {
+            margin-bottom: 10px;
+        }
+
+        .hobbies-row input[type="checkbox"] {
+            margin-right: 5px;
+            margin-left: 15px;
+        }
+
+        .hobbies-row label {
+            width: auto;
+            color: white;
+            margin-right: 15px;
+        }
+
+        .qualification-section {
+            background-color: #4169E1;
+            padding: 20px;
+            margin: 20px 0;
+            border: 2px solid #000080;
+        }
+
+        .qualification-section h3 {
+            color: white;
+            margin: 0 0 15px 0;
+            text-align: center;
+        }
+
+        .qual-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .qual-table th {
+            background-color: #1E90FF;
+            color: white;
+            padding: 8px;
+            border: 1px solid white;
+            text-align: center;
+        }
+
+        .qual-table td {
+            padding: 5px;
+            border: 1px solid white;
+            text-align: center;
+        }
+
+        .qual-table input[type="text"] {
+            width: 90%;
+            margin: 0;
+        }
+
+        .qual-row-label {
+            background-color: #4169E1;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .course-section {
+            margin: 20px 0;
+        }
+
+        .course-row {
+            margin-bottom: 10px;
+        }
+
+        .course-row input[type="radio"] {
+            margin-right: 5px;
+            margin-left: 15px;
+        }
+
+        .course-row label {
+            width: auto;
+            color: white;
+            margin-right: 15px;
+        }
+
+        .button-section {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .button-section input[type="submit"],
+        .button-section input[type="reset"] {
+            padding: 10px 20px;
+            margin: 0 10px;
+            border: 1px solid #666;
+            background-color: #f0f0f0;
+            cursor: pointer;
+        }
+
+        .button-section input[type="submit"]:hover,
+        .button-section input[type="reset"]:hover {
+            background-color: #ddd;
+        }
+
+        .hint {
+            color: white;
+            font-size: 12px;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+<div class="form-container">
+    <form action="registration-form" name="formDangKy" method="GET">
+    <!-- Personal Information Section -->
+        <div class="form-row">
+            <label for="firstname">First name</label>
+            <input type="text" id="firstname" name="firstname" maxlength="30">
+            <span class="hint">(max 30 characters a-z and A-Z)</span>
+        </div>
+
+        <div class="form-row">
+            <label for="lastname">Last name</label>
+            <input type="text" id="lastname" name="lastname" maxlength="30">
+            <span class="hint">(max 30 characters a-z and A-Z)</span>
+        </div>
+
+        <div class="form-row">
+            <label >Date of birth</label>
+            <select name="day" id="day">
+                <option value="">Day</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+                <option value="12">12</option>
+                <option value="13">13</option>
+                <option value="14">14</option>
+                <option value="15">15</option>
+                <option value="16">16</option>
+                <option value="17">17</option>
+                <option value="18">18</option>
+                <option value="19">19</option>
+                <option value="20">20</option>
+                <option value="21">21</option>
+                <option value="22">22</option>
+                <option value="23">23</option>
+                <option value="24">24</option>
+                <option value="25">25</option>
+                <option value="26">26</option>
+                <option value="27">27</option>
+                <option value="28">28</option>
+                <option value="29">29</option>
+                <option value="30">30</option>
+                <option value="31">31</option>
+            </select>
+            <select name="month" id="month">
+                <option value="">Month</option>
+                <option value="1">January</option>
+                <option value="2">February</option>
+                <option value="3">March</option>
+                <option value="4">April</option>
+                <option value="5">May</option>
+                <option value="6">June</option>
+                <option value="7">July</option>
+                <option value="8">August</option>
+                <option value="9">September</option>
+                <option value="10">October</option>
+                <option value="11">November</option>
+                <option value="12">December</option>
+            </select>
+            <select name="year" id="year">
+                <option value="">Year</option>
+                <option value="2010">2010</option>
+                <option value="2009">2009</option>
+                <option value="2008">2008</option>
+                <option value="2007">2007</option>
+                <option value="2006">2006</option>
+                <option value="2005">2005</option>
+                <option value="2004">2004</option>
+                <option value="2003">2003</option>
+                <option value="2002">2002</option>
+                <option value="2001">2001</option>
+                <option value="2000">2000</option>
+                <option value="1999">1999</option>
+                <option value="1998">1998</option>
+                <option value="1997">1997</option>
+                <option value="1996">1996</option>
+                <option value="1995">1995</option>
+                <option value="1994">1994</option>
+                <option value="1993">1993</option>
+                <option value="1992">1992</option>
+                <option value="1991">1991</option>
+                <option value="1990">1990</option>
+            </select>
+        </div>
+
+        <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+        </div>
+
+        <div class="form-row">
+            <label for="mobile">Mobile number</label>
+            <input type="text" id="mobile" name="mobile" maxlength="10">
+            <span class="hint">(10 digit number)</span>
+        </div>
+
+        <div class="form-row">
+            <label>Gender</label>
+            <div class="gender-group">
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <label for="address">Address</label>
+            <textarea id="address" name="address"></textarea>
+        </div>
+
+        <div class="form-row">
+            <label for="city">City</label>
+            <input type="text" id="city" name="city" maxlength="30">
+            <span class="hint">(max 30 characters a-z and A-Z)</span>
+        </div>
+
+        <div class="form-row">
+            <label for="pincode">Pin code</label>
+            <input type="text" id="pincode" name="pincode" maxlength="6">
+            <span class="hint">(6 digit number)</span>
+        </div>
+
+        <div class="form-row">
+            <label for="state">State</label>
+            <input type="text" id="state" name="state" maxlength="30">
+            <span class="hint">(max 30 characters a-z and A-Z)</span>
+        </div>
+
+        <div class="form-row">
+            <label for="country">Country</label>
+            <input type="text" id="country" name="country" value="India">
+        </div>
+
+        <!-- Hobbies Section -->
+        <div class="hobbies-section">
+            <div class="hobbies-row">
+                <label>Hobbies</label>
+                <input type="checkbox" id="drawing" name="hobbies[]" value="drawing">
+                <label for="drawing">Drawing</label>
+                <input type="checkbox" id="singing" name="hobbies[]" value="singing">
+                <label for="singing">Singing</label>
+                <input type="checkbox" id="dancing" name="hobbies[]" value="dancing">
+                <label for="dancing">Dancing</label>
+                <input type="checkbox" id="sketching" name="hobbies[]" value="sketching">
+                <label for="sketching">Sketching</label>
+                <input type="checkbox" id="others" name="hobbies[]" value="others">
+                <label for="others">Others</label>
+                <input type="text" name="other_hobby" placeholder="Specify other hobby" style="width: 110px; margin: 0px;">
+            </div>
+        </div>
+
+        <!-- Qualification Section -->
+        <div class="qualification-section">
+            <h3>Qualification</h3>
+            <table class="qual-table">
+                <thead>
+                <tr>
+                    <th>Sl.No</th>
+                    <th>Examination</th>
+                    <th>Board</th>
+                    <th>Percentage</th>
+                    <th>Year of Passing</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td class="qual-row-label">1</td>
+                    <td class="qual-row-label">Class X</td>
+                    <td><input type="text" name="class10_board"></td>
+                    <td><input type="text" name="class10_percentage"></td>
+                    <td><input type="text" name="class10_year"></td>
+                </tr>
+                <tr>
+                    <td class="qual-row-label">2</td>
+                    <td class="qual-row-label">Class XII</td>
+                    <td><input type="text" name="class12_board"></td>
+                    <td><input type="text" name="class12_percentage"></td>
+                    <td><input type="text" name="class12_year"></td>
+                </tr>
+                <tr>
+                    <td class="qual-row-label">3</td>
+                    <td class="qual-row-label">Graduation</td>
+                    <td><input type="text" name="graduation_board"></td>
+                    <td><input type="text" name="graduation_percentage"></td>
+                    <td><input type="text" name="graduation_year"></td>
+                </tr>
+                <tr>
+                    <td class="qual-row-label">4</td>
+                    <td class="qual-row-label">Masters</td>
+                    <td><input type="text" name="masters_board"></td>
+                    <td><input type="text" name="masters_percentage"></td>
+                    <td><input type="text" name="masters_year"></td>
+                </tr>
+                </tbody>
+            </table>
+            <div style="text-align: center; margin-top: 10px; color: white;">
+                <em>(10 char max) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (upto 2 decimal)</em>
+            </div>
+        </div>
+
+        <!-- Course Section -->
+        <div class="course-section">
+            <div class="course-row">
+                <label>Course applied for</label>
+                <input type="radio" id="bca" name="course" value="BCA">
+                <label for="bca">BCA</label>
+                <input type="radio" id="bcom" name="course" value="B.Com">
+                <label for="bcom">B.Com</label>
+                <input type="radio" id="bsc" name="course" value="B.Sc">
+                <label for="bsc">B.Sc</label>
+                <input type="radio" id="ba" name="course" value="BA">
+                <label for="ba">BA</label>
+            </div>
+        </div>
+
+        <!-- Submit and Reset Buttons -->
+        <div class="button-section">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+</div>
+</body>
+</html>
