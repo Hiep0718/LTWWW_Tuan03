@@ -18,6 +18,13 @@
 %>
 
 <h2>Registration Result</h2>
+<h3>Student Information</h3>
+<h2>Registration Result</h2>
+<p>First name: <%= student.getFirstName() %></p>
+<p>Last name: <%= student.getLastName() %></p>
+<p>Email: <%= student.getEmail() %></p>
+<p>Gender: <%= student.getGender() %></p>
+<p>Date of Birth: <%= student.getDateOfBirth() %></p>
 
 </body>
 </html>
